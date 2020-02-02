@@ -12,7 +12,8 @@
 [youtube link](https://www.youtube.com/watch?v=OIoWGR4F3Qo)
 - Slow tempo
 - Harmony: Minimum harmony, repeat same code, sometimes replaced with full chorus in the first verse. In Second verse intensified with use of both of organ and chorus
-- Melody: 
+- Melody: cheerful and bouncy
 - Instruments: organ, full chorus
+- Form: very simple with only voice, chorus and organ. More additive towards the end of the song. 
 
 # Interactive Experience
