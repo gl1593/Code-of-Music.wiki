@@ -1,3 +1,4 @@
 ## Chapter 2
   I liked the comparison of heartbeat to tempo, which allowed me to understand the concept right away. It's interesting how without even being able to differentiate between rhythm, tempo, and meter, I instinctively understood these elements in a song. Given the proper examples, I can easily connect them to a name: rhythm, tempo, and meter. 
-  I had only thought of music as wholesome--partially because I was not able to single out each element. Now that it is dissected into all the elements that compose it, rather combine to make something more than the simple addition of each element, it is fascinating to think that the final touch to music is done by our brain. 
+
+  I had only thought of music as wholesome--partially because I was not able to single out each element. Now that it is dissected into all the elements that compose it, rather combine to make something more than the simple addition of each element, it is fascinating to think that the final touch to music is done by our brain. It is also not only because I am ignorant of these melodies but because human brain automatically identifies as a group. 
