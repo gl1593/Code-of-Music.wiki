@@ -21,4 +21,6 @@ Originally, I wanted each note to represent different color, so that when there 
 ### **Future Work**
 The simple tree that I made was what I intended, but now seeing it as the only thing on screen it does seem a bit simple. I want to improve the visuals of the tree more. I would be adding colors to the boxes too as previously mentioned.
 
+The user has control over the melody right now but no control over the duration. The duration run as I have set it. It would be interesting to make another tree or incorporate both into one tree.
+
 My plan was to continue on from my rhythm project the idea of saving the music in a card. So I want to make a visual representation of the resulting music too.
