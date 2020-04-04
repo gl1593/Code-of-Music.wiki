@@ -3,6 +3,7 @@ My inspiration was from [tree](https://editor.p5js.org/luisa/sketches/ryzA3rvpm)
 
 ### **Demo**
 https://editor.p5js.org/shb05222/present/KW1-IAMkN
+
 video: [https://vimeo.com/user96394711/review/404124309/900ea7cd63](https://vimeo.com/user96394711/review/404124309/900ea7cd63)
 
 The user can hear the note by hovering the cursor over the box. They can compare which notes are more harmonious and can click on their preferred box. This will make the probability for these two notes to come together higher. The user chooses three times and in the last choice, the probability is set and the music plays. The resulting music is visually illustrated by lines, each note represented by different color and each duration represented by the length of the line. 
