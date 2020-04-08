@@ -1,1 +1,3 @@
 The song I picked for interesting timbre is [Expanding Electricity by Kaitlyn Aurelia](https://soundcloud.com/ghostly/kaitlyn-aurelia-smith-expanding-electricity?in=soundcloud-circuits/sets/psychedelic-electronic). This song moves on from string instruments to synth and other electronic sound creating a big transition in timbre. Later, a percussion instrument like marimba and human voice also joins the song, creating further variety in timbre. By 2:45, a flute like sound joins the music. Although consisting of different timbre, these sounds come together harmoniously. 
+
+<video src="https://github.com/gl1593/Code-of-Music/blob/master/sound1.mp4" width="320" height="200" controls preload></video>
