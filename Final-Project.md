@@ -1,1 +1,5 @@
-<br>
+The final project my idea was to create a night sky. I borrowed from what I have already made for my previous projects but also developed it to something new. At a time of quarantine and social distancing, people are not able to go out as much. Fortunately, the decrease in contact with humans has allowed nature to recover some of its marvelous features. While referencing to a typical imagery of meditation and calmness with a person sitting in front of the sky full of stars, I wanted to dream of a time when the stars, lost in the bright lights of the city, are more common experiences for us. I wanted to deliver an experience that would be both calming our distress in this period and make us feel closer to nature which I am quite separated from. 
+
+The general design is aiming for a quiet and peaceful night. On the bottom there are sliders that represents buildings of a city. The color of the night sky is chosen to seem to be an early night. Originally I used a gradient of dark blue and bright sky blue, but the animation for other elements did not work with it because it was only executed once. 
+
+The project is divided into three sections.
