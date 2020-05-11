@@ -12,5 +12,9 @@ The project is divided into three sections. The first section is where the user 
 
 The secon section is where the user decides the high hats. ![](https://github.com/gl1593/Code-of-Music/blob/master/2.png) <br> The high hats are represented by stars. They first appear inside the moon, and when the user drags it outside of the moon it changes its color to white. When the star is placed it returns a high hat as a immediate feedback telling user that a star is a high hat. The draggable feature of the stars was taken and adjusted from the draggable faces of my harmony project. The user can hover over the buildings and decide where to have a high hat. 
 
-The third section returns the song created by the user and illustrates what night sky as a form of record of the song. ![](https://github.com/gl1593/Code-of-Music/blob/master/3.png) <br> 
+The third section returns the song created by the user and illustrates what night sky as a form of record of the song. ![](https://github.com/gl1593/Code-of-Music/blob/master/3.png) <br> This is the part where I had the most trouble trying to read the elements value and play a note accordingly. I ended up using the Tone.Pattern for the melody and a simple schedule repeat for the beat. There seems to be a delay when the beat is playing, which I want to update to be on the correct beat.
 
+***
+
+Further developments would definitely be adding more elements. I originally wanted to add a shooting star for a longer percussion sound, and another element for a harmony to the melody. I also wanted to change the durations of each note when played, but it kept getting errors or sounding awful. Having different durations for the notes will add more to the diversity of the music generated.
+ 
